@@ -35,9 +35,6 @@ ______________________
 10. Refer the below video for quick introduction of the application. 
    http://www.powtoon.com/show/ettk3bdHIAK/how-to-use-ebay-vivid/
 
-![vivid1](https://github.corp.ebay.com/github-enterprise-assets/0000/3887/0000/3776/8986d1f0-6c30-11e4-880b-a7c094efa6a2.png)
-
-
 How to use CLI?
 
 _____________
