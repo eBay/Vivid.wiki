@@ -21,6 +21,7 @@ Currently two version of jars are available-
 2. CLI version (vivid-0.0.1-SNAPSHOT-cli.jar)
 
 How to use Executable Jar?
+
 ______________________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
@@ -38,6 +39,7 @@ ______________________
 
 
 How to use CLI?
+
 _____________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
