@@ -15,10 +15,8 @@ Run following commands to setup the environment-
 
 #How to build the jar file-
 User can build either swing based UI application or a command line jar.
-Build Swing application-
-Comment line#103 in Vivid.java and buld the application using maven Command
-Build command line jar-
-Comment from line#87 to line#96 and build the application using maven command 
+* **Build Swing application**-Comment line#103 in Vivid.java and buld the application using maven Command
+* **Build command line jar**-Comment from line#87 to line#96 and build the application using maven command 
 
 How to use Swing application?
 ______________________
