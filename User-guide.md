@@ -15,13 +15,14 @@ Run following commands to setup the environment-
 1. Download http://www.imagemagick.org/download/binaries/ImageMagick-6.9.0-0-Q16-x64-dll.exe
 2. Double click to install it. Accept all the default settings
 
+#How to build the jar file-
+User can build either swing based UI application or a command line jar.
+Build Swing application-
+Comment line#103 in Vivid.java and buld the application using maven Command
+Build command line jar-
+Comment from line#87 to line#96 and build the application using maven command 
 
-Currently two version of jars are available-
-1. Executable Jar with UI (vivid-0.0.1-SNAPSHOT-exe.jar)
-2. CLI version (vivid-0.0.1-SNAPSHOT-cli.jar)
-
-How to use Executable Jar?
-
+How to use Swing application?
 ______________________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
@@ -36,7 +37,6 @@ ______________________
    http://www.powtoon.com/show/ettk3bdHIAK/how-to-use-ebay-vivid/
 
 How to use CLI?
-
 _____________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
