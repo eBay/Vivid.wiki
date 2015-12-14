@@ -9,7 +9,6 @@ Run following commands to setup the environment-
 5. Wait for current installation to finish
 6. brew install imagemagick
 7. brew install phantomjs
-
 Windows-
 Run following commands to setup the environment-
 1. Download http://www.imagemagick.org/download/binaries/ImageMagick-6.9.0-0-Q16-x64-dll.exe
