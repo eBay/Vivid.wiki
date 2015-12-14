@@ -18,7 +18,7 @@ User can build either swing based UI application or a command line jar.
 * **Build Swing application**-Comment line#103 in Vivid.java and buld the application using maven Command
 * **Build command line jar**-Comment from line#87 to line#96 and build the application using maven command 
 
-How to use Swing application?
+**How to use Swing application?**
 ______________________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
@@ -32,7 +32,7 @@ ______________________
 10. Refer the below video for quick introduction of the application. 
    http://www.powtoon.com/show/ettk3bdHIAK/how-to-use-ebay-vivid/
 
-How to use CLI?
+**How to use CLI?**
 _____________
 1. Create a directory Vivid under your username on windows it will be C:\Users\[your NT user name] on Mac /Users/[your user name]
 2. Download the jar
