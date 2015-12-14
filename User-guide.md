@@ -1,6 +1,5 @@
 #How to use eBay Vivid
-Mac OS-
-* Run following commands to setup the environment-
+Mac OS-Run following commands to setup the environment-
 * Open terminal and copy paste below commands one by one
 * ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 * Press Enter
