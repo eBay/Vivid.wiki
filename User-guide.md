@@ -11,8 +11,8 @@ Mac OS-
 
 Windows-
 Run following commands to setup the environment-
-1. Download http://www.imagemagick.org/download/binaries/ImageMagick-6.9.0-0-Q16-x64-dll.exe
-2. Double click to install it. Accept all the default settings
+* Download http://www.imagemagick.org/download/binaries/ImageMagick-6.9.0-0-Q16-x64-dll.exe
+* Double click to install it. Accept all the default settings
 
 #How to build the jar file-
 User can build either swing based UI application or a command line jar.
