@@ -2,13 +2,13 @@
 
 Mac OS-
 Run following commands to setup the environment-
-1. Open terminal and copy paste below commands one by one
-2. ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-3. Press Enter
-4. Enter your NT password
-5. Wait for current installation to finish
-6. brew install imagemagick
-7. brew install phantomjs
+Open terminal and copy paste below commands one by one
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+Press Enter
+Enter your NT password
+Wait for current installation to finish
+brew install imagemagick
+brew install phantomjs
 
 Windows-
 Run following commands to setup the environment-
