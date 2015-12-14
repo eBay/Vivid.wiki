@@ -5,13 +5,13 @@ Run following commands to setup the environment-
 1. Open terminal and copy paste below commands one by one
 2. ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 3. Press Enter
-1. Enter your NT password
-1. Wait for current installation to finish
-1. brew install imagemagick
-1. brew install phantomjs
+4. Enter your NT password
+5. Wait for current installation to finish
+6. brew install imagemagick
+7. brew install phantomjs
 
 Windows-
-Download and install imagemagic-
+Run following commands to setup the environment-
 1. Download http://www.imagemagick.org/download/binaries/ImageMagick-6.9.0-0-Q16-x64-dll.exe
 2. Double click to install it. Accept all the default settings
 
